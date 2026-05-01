@@ -1,0 +1,77 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[application]
+
+config/name="ARPG Prototype"
+run/main_scene="res://scenes/Main.tscn"
+config/features=PackedStringArray("4.2", "Mobile")
+config/icon="res://icon.svg"
+
+[display]
+
+window/size/viewport_width=1080
+window/size/viewport_height=1920
+window/stretch/mode="canvas_items"
+window/handheld/orientation=1
+
+[global_group]
+
+loot=""
+
+[layer_names]
+
+3d_navigation/layer_1="Move"
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+
+[xogot]
+
+project/editorState=[{
+"column": 20,
+"line": 627,
+"path": "res://scripts/ui/hud.gd",
+"type": "file"
+}, {
+"column": 0,
+"line": 142,
+"path": "res://scripts/player.gd",
+"type": "file"
+}, {
+"column": 0,
+"line": 291,
+"path": "res://scripts/inventory/inventory.gd",
+"type": "file"
+}, {
+"column": 35,
+"line": 55,
+"path": "res://scripts/enemy.gd",
+"type": "file"
+}, {
+"column": 0,
+"line": 37,
+"path": "res://scripts/main.gd",
+"type": "file"
+}, {
+"column": 43,
+"current": true,
+"line": 94,
+"path": "res://scripts/loot/itempickup.gd",
+"type": "file"
+}, {
+"column": 0,
+"line": 85,
+"path": "res://scripts/loot/loot_dropper.gd",
+"type": "file"
+}]
+project/breakpoints={}
+project/xogot_game_id="3552_rouelike-prototype"
